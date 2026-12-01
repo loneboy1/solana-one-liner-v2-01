@@ -1,0 +1,1 @@
+{"description":"The Solana One-Liner Open v2 — rubric-scored one-line pitch for the Solana network (make.fun)","license":"MIT","name":"solana-one-liner-v2-01","scripts":{"start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
